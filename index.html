@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xyxy - Coding Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="cyber-grid"></div>
+        <div class="neon-orbs">
+            <div class="neon-orb"></div>
+            <div class="neon-orb"></div>
+            <div class="neon-orb"></div>
+        </div>
+    </div>
+    
+        
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">XYXY</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">HOME</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="XYXY">XYXY</h1>
+            <div class="energy-rings">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="ring"></div>
+            </div>
+            <p class="subtitle">CODING PORTFOLIO</p>
+            <div class="typing-text">
+                <span class="typed-text"></span>
+                <span class="cursor">|</span>
+            </div>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('projects')">VIEW WORK</button>
+                <button class="btn-secondary" onclick="scrollToSection('contact')">GET IN TOUCH</button>
+            </div>
+            <div class="floating-code">
+                <span>{</span>
+                <span>while(true)</span>
+                <span>{</span>
+                <span>code();</span>
+                <span>}</span>
+                <span>}</span>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="code-matrix"></div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">PROGRAMMING LANGUAGES</h2>
+            <div class="skills-grid">
+                <div class="skill-card" data-language="cpp">
+                    <div class="skill-icon">
+                        <div class="icon-cpp">C++</div>
+                    </div>
+                    <h3>C++</h3>
+                    <p>High-performance systems programming</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 90%"></div>
+                    </div>
+                    <div class="skill-particles"></div>
+                </div>
+                
+                <div class="skill-card" data-language="python">
+                    <div class="skill-icon">
+                        <div class="icon-python">🐍</div>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Data science & automation</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 85%"></div>
+                    </div>
+                    <div class="skill-particles"></div>
+                </div>
+                
+                <div class="skill-card" data-language="csharp">
+                    <div class="skill-icon">
+                        <div class="icon-csharp">C#</div>
+                    </div>
+                    <h3>C#</h3>
+                    <p>.NET development & game dev</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 80%"></div>
+                    </div>
+                    <div class="skill-particles"></div>
+                </div>
+                
+                <div class="skill-card" data-language="typescript">
+                    <div class="skill-icon">
+                        <div class="icon-ts">TS</div>
+                    </div>
+                    <h3>TypeScript</h3>
+                    <p>Modern web development</p>
+                    <div class="skill-level">
+                        <div class="level-bar" style="width: 88%"></div>
+                    </div>
+                    <div class="skill-particles"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">FEATURED PROJECTS</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>SYSTEM OPTIMIZER</h3>
+                        <p>C++ performance optimization tool</p>
+                        <div class="project-tech">
+                            <span>C++</span>
+                            <span>Assembly</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI DATA PIPELINE</h3>
+                        <p>Machine learning data processing</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>GAME ENGINE</h3>
+                        <p>Custom 3D game engine</p>
+                        <div class="project-tech">
+                            <span>C#</span>
+                            <span>Unity</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>WEB PLATFORM</h3>
+                        <p>Full-stack application</p>
+                        <div class="project-tech">
+                            <span>TypeScript</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">CONNECT</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>LET'S BUILD SOMETHING AMAZING</h3>
+                    <p>Ready to collaborate on your next project?</p>
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span>contact@xyxy.dev</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💻</span>
+                            <span>github.com/xyxy</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">🔗</span>
+                            <span>linkedin.com/in/xyxy</span>
+                        </div>
+                        <div class="contact-item discord-item">
+                            <span class="contact-icon">💎</span>
+                            <span>Discord: heno_tiktok</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <input type="text" placeholder="NAME" required>
+                        <input type="email" placeholder="EMAIL" required>
+                        <textarea placeholder="MESSAGE" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 XYXY. ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
